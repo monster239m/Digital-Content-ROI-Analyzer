@@ -1,0 +1,36 @@
+{
+  "dataset_size": 500,
+  "missing_shares_count": 25,
+  "injected_outliers": [
+    134,
+    464
+  ],
+  "t_test": {
+    "p_value": 0.3843,
+    "reject_null": false,
+    "mean_how_to": 1898.1899,
+    "mean_news": 1769.5,
+    "interpretation": "Fail to reject H0: no statistically significant engagement difference between How-to and News posts."
+  },
+  "anova": {
+    "p_value": 0.4991,
+    "reject_null": false,
+    "interpretation": "Fail to reject H0: mean views are not significantly different across topics."
+  },
+  "regression": {
+    "r_squared": 0.0353,
+    "adj_r_squared": 0.0275,
+    "interpretation": "Model R-squared is 0.035 (adjusted 0.028), showing the proportion of variance in views explained by word_count, has_image, publish_hour, and engagement_score."
+  },
+  "outliers": {
+    "iqr_outlier_count": 26,
+    "upper_bound": 25028.75,
+    "top_1pct_threshold": 47563.83,
+    "interpretation": "Top 1% view outliers were removed for a stability check; this supports practical planning without being overly influenced by rare viral posts."
+  },
+  "image_test": {
+    "p_value": 0.1623,
+    "interpretation": "The image effect is not statistically significant in this sample."
+  },
+  "memo_path": "assets/tables/business_memo.txt"
+}

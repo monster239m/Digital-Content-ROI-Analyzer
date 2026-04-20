@@ -1,0 +1,7 @@
+dataset,content_topic,avg_views
+With outliers,Finance,15135.465408805032
+Without top 1%,Finance,12066.70253164557
+With outliers,Health,10882.436046511628
+Without top 1%,Health,10653.678362573099
+With outliers,Tech,14306.84023668639
+Without top 1%,Tech,10355.55421686747

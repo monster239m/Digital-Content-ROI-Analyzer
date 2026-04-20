@@ -1,0 +1,17 @@
+Date: 09 April 2026
+
+To: Digital Content Manager
+From: Data Analytics Team
+Subject: Digital Content ROI Analyzer Findings
+
+Dear Digital Content Manager,
+
+We analyzed 500 blog posts to evaluate engagement and return potential across topics and formats. The How-to versus News t-test produced p-value = 0.3843, with average engagement scores of 1898.2 and 1769.5, respectively. This means there is no statistically significant difference between the two formats at the 5% significance level.
+
+Our topic-level ANOVA for views reported p-value = 0.4991, indicating no strong evidence of topic-level view differences. The image analysis (t-test on engagement by has_image) gave p-value = 0.1623. The image effect is not statistically significant in this sample. We recommend maintaining or increasing image usage, especially in high-value posts.
+
+Outlier review identified extreme viral posts that inflate average view metrics. For strategic planning, use both full-data and outlier-trimmed benchmarks; the trimmed view is more stable for routine forecasting, while viral-post tracking should remain a separate growth KPI.
+
+Sincerely,
+Mithun - Analyst
+
