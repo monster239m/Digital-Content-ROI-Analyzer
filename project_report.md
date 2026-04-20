@@ -4,17 +4,13 @@
 
 **Prepared for the Digital Content Analytics Project**
 
-**Author:** Rahul
+**Author:** Mithun
 
-**Date:** 18 April 2026
+**Date:** April 2026
 
 **Program:** Doctoral Research in Applied Data Science & Content Analytics
 
-**Institution:** Postgraduate Research Division
-
-**Supervisor:** Dr. [Research Supervisor Name]
-
-**Word Count:** ~18,500 words | **Estimated Pages:** 42–48
+**Institution:** UIC/ Chandigarh University
 
 ---
 
